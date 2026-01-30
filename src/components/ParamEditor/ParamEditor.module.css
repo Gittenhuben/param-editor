@@ -1,0 +1,29 @@
+.editor {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.label {
+  flex: 0 0 200px;
+  text-align: center;
+  margin-right: 10px;
+  font-size: 20px;
+  max-width: 200px;
+}
+
+.input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 20px;
+  max-width: 250px;
+}
